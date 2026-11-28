@@ -6,6 +6,10 @@ A walk-forward allocator that splits capital across a small book of strategies (
 
 I built this for a small book of market-neutral strategies, one of which carries gap risk. The return series are proprietary and not in this repo. Everything here runs on a **synthetic panel with the same shape** (a monthly-only stretch, then about three years of daily data), so you can clone the repo and reproduce every number below.
 
+## Watch
+
+- Video walkthrough: [Data Leakage, Walk-Forward Validation, Purging and Embargo](https://youtu.be/QTZUTdkPCxQ)
+
 ## What problem this solves
 
 A fund runs a few strategies and has to decide how much capital each one gets. The mandate says the whole book must never lose more than a fixed share of capital in a single day. Monthly history is long but hides bad days, and daily history is short, so this repo uses both: monthly data for the averages, daily data to check the loss limit.
